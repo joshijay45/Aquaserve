@@ -1,4 +1,6 @@
-# Digital Water Supply Mobile Application
+# Mobile Application 
+
+# Digital Water Supply System
 
 This project is a mobile application developed to digitalize the daily water supply system. The primary objective is to reduce manual human workload by automating orders, enabling easy digital payments, and maintaining a clear transaction history for customers with wallet system.
 
